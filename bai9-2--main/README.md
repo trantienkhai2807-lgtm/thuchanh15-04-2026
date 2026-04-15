@@ -1,5 +1,5 @@
-Họ và tên: Vũ Tiến Mạnh     
-MSSV: 23810310375
+Họ và tên: Trần Tiến Khải
+MSSV: 23810310384
 
 KQ SP:
 <img width="405" height="869" alt="image" src="https://github.com/user-attachments/assets/7f572cfa-bafc-4d33-87ff-2acb219e45c1" />
